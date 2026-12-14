@@ -2,20 +2,23 @@
 <html lang="fr">
 
 <head>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio Cedric CHEN</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link href="styles/style.css" rel="stylesheet">
+
 </head>
 
 <body>
 
   <header>
-    <nav class="navbar navbar-expand-lg navbar-light bg-body-secondary fixed-top shadow-sm px-4">
+
+    <nav class="navbar navbar-expand-lg bg-body-secondary fixed-top shadow-sm px-4">
+
       <div class="container-fluid">
 
         <a class="navbar-brand" href="#">
@@ -27,42 +30,48 @@
         </button>
 
         <div class="collapse navbar-collapse" id="menu">
+
           <div class="navbar-nav ms-auto gap-2">
 
-            <a class="nav-link" href="#">Accueil</a>
+            <a class="nav-link" href="#accueil">Accueil</a>
             <a class="nav-link" href="#projets">Projets</a>
             <a class="nav-link" href="#competences">Compétences</a>
             <a class="nav-link" href="#apropos">À Propos</a>
             <a class="nav-link" href="#contact">Me Contacter</a>
-            <a class="nav-link" href="CV_CHEN_CEDRIC.pdf" download>
+            <a class="nav-link" href="fichier_pdf/CV_CHEN_CEDRIC.pdf" download>
               CV <i class="bi bi-download"></i>
             </a>
 
           </div>
+
         </div>
 
       </div>
+
     </nav>
+
   </header>
 
   <main>
 
     <!-- ACCUEIL -->
-    <section class="min-vh-100 d-flex flex-column justify-content-center align-items-center text-center text-dark bg-light pt-5 px-3">
+    <section  id="accueil" class="min-vh-100 d-flex flex-column justify-content-center align-items-center text-center text-dark bg-light pt-5 px-3" style="padding-top: 90px;">
 
       <img src="images/photo.jpg" alt="Photo de profil" class="rounded-circle object-fit-cover shadow mb-2" width="200" height="200">
       
       <p class="fw-semibold text-uppercase opacity-75 mb-1">
         Bienvenue sur mon portfolio
       </p>
-      <h1 class="fw-semibold text-uppercase mb-2">Cedric CHEN</h1>
-      <p class="fs-2 mb-4">Étudiant en Informatique - Développement d'Applications & Nouvelles Technologies</p>
+
+      <h1 class="fs-2 fw-semibold text-uppercase mb-2">Cedric CHEN</h1>
+
+      <p class="fs-3 mb-4">Étudiant en Informatique - Développement d'Applications & Nouvelles Technologies</p>
 
       <p class="opacity-75 mb-4 mx-auto" style="max-width: 600px;">
         Passionné par le développement web et la programmation. J’oriente mes études dans ce domaine, guidé par mon désir d'apprendre et ma curiosité. À la recherche d'un stage pour ma L2.
       </p>
 
-      <a href="CV_CHEN_CEDRIC.pdf" download class="btn btn-dark btn-lg fw-semibold shadow-sm">
+      <a href="fichier_pdf/CV_CHEN_CEDRIC.pdf" download class="btn btn-dark btn-lg fw-semibold shadow-sm">
         Télécharger mon CV
         <i class="bi bi-download"></i>
       </a>
@@ -70,49 +79,54 @@
     </section>
 
     <!-- PROJETS -->
-    <section id="projets" class="min-vh-100 py-5">
-      <div class="container-fluid px-4">
+    <section id="projets" class="min-vh-100 container-fluid px-4 py-5">
 
-        <h2 class="police_section">-Projets-</h2>
+      <h2 class="police_section">-Projets-</h2>
 
-        <div class="row g-4 justify-content-center mt-4">
-          <div class="col-12 col-md-6 col-lg-4">
+      <div class="row g-4 justify-content-center mt-4">
 
-            <div class="card shadow-sm border-0" data-bs-toggle="modal" data-bs-target="#modalRobot" role="button">
-              <img src="images/projet-robot.png" class="card-img-top object-fit-cover" alt="Robot suiveur de ligne">
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="card shadow-sm border-0" data-bs-toggle="modal" data-bs-target="#modalRobot" role="button">
+
+            <img src="images/projet-robot.png" class="card-img-top object-fit-cover" alt="Robot suiveur de ligne">
               
-              <div class="card-body">
-                <div class="mb-2">
-                  <small>2025 – 2026</small>
-                </div>  
+            <div class="card-body">
 
-                <h5 class="card-title fw-bold">Robot suiveur de ligne</h5>
+              <div class="mb-2">
+                <small>2025 – 2026</small>
+              </div>  
+
+              <h5 class="card-title fw-bold">Robot suiveur de ligne</h5>
                 
-                <p class="card-text opacity-75">
-                  Conception du circuit de commande et programmation en Python de la navigation autonome (croisements et sortie de labyrinthe).
-                </p>
-              </div>
+              <p class="card-text opacity-75">
+                 Conception du circuit de commande et programmation en Python de la navigation autonome (croisements et sortie de labyrinthe).
+              </p>
+
             </div>
 
-          </div>
+           </div>
+
         </div>
 
       </div>
+
     </section>
 
     <!-- MODAL PROJET : Robot suiveur de ligne -->
     <div class="modal fade" id="modalRobot" tabindex="-1" aria-labelledby="modalRobotLabel" aria-hidden="true">
+
       <div class="modal-dialog">
+
         <div class="modal-content border-0 shadow">
           
           <div class="modal-header bg-dark text-white">
             <h5 class="modal-title fw-bold" id="modalRobotLabel">Robot suiveur de ligne</h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
           </div>
 
           <div class="modal-body p-4">
             <h6 class="fw-bold">Objectif du projet</h6>
-            <p class="text-muted mb-0">
+            <p class="opacity-75 mb-0">
               Rendre autonome un robot mobile pré-assemblé capable de détecter et suivre une trajectoire noire au sol, franchir des croisements en « 8 » et sortir d'un labyrinthe.
             </p>
           </div>
@@ -121,149 +135,166 @@
             <a href="https://github.com/Sheikod07/robot-suiveur-de-ligne" target="_blank" rel="noopener noreferrer" class="btn btn-dark d-inline-flex align-items-center gap-2">
               <i class="bi bi-github"></i> Voir le code sur GitHub
             </a>
-            <a href="Compte_rendu_Projet_Robot_suiveur_de_ligne.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark d-inline-flex align-items-center gap-2">
+            <a href="fichier_pdf/Compte_rendu_Projet_Robot_suiveur_de_ligne.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark d-inline-flex align-items-center gap-2">
               <i class="bi bi-file-earmark-pdf"></i> Compte-rendu (PDF)
             </a>
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
           </div>
 
         </div>
+
       </div>
+
     </div>
 
     <!-- COMPÉTENCES -->
-    <section id="competences" class="min-vh-100 d-flex flex-column py-5 bg-body-secondary">
-      <div class="container-fluid px-4">
+    <section id="competences" class="min-vh-100 container-fluid px-4 py-5 bg-body-secondary">
 
-        <h2 class="police_section">-Compétences-</h2>
+      <h2 class="police_section">-Compétences-</h2>
 
-        <div class="row g-4 justify-content-center mt-3">
+      <div class="row g-4 justify-content-center mt-3">
       
-          <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
-            <h5 class="fw-bold mb-3">Langages & Web</h5>
+        <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
 
-            <ul class="list-unstyled">
-              <li class="mb-2">
-                <i class="devicon-c-plain colored fs-5 mt-1"></i>
-                <span><strong>C :</strong> pointeurs, allocation dynamique et structures de données</span>
-              </li>
+          <h5 class="fw-bold mb-3">Langages & Web</h5>
 
-              <li class="mb-2">
-                <i class="devicon-python-plain colored fs-5 mt-1"></i>
-                <span><strong>Python :</strong> scripts, algorithmique et résolution de problèmes</span>
-              </li>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="devicon-c-plain colored fs-5 me-2"></i>
+              <span><strong>C :</strong> pointeurs, allocation dynamique et structures de données</span>
+            </li>
 
-              <li class="mb-2">
-                <i class="devicon-bash-plain fs-5 mt-1"></i>
-                <span><strong>Bash :</strong> scripts shell et automatisation sous Linux</span>
-              </li>
+            <li class="mb-2">
+              <i class="devicon-python-plain colored fs-5 me-2"></i>
+              <span><strong>Python :</strong> scripts, algorithmique et résolution de problèmes</span>
+            </li>
 
-              <li class="mb-2">
-                <i class="bi bi-cpu fs-5 mt-1"></i>
-                <span><strong>Assembleur RISC-V :</strong> registres, pile et appels de fonctions</span>
-              </li>
+            <li class="mb-2">
+              <i class="devicon-bash-plain fs-5 me-2"></i>
+              <span><strong>Bash :</strong> scripts shell et automatisation sous Linux</span>
+            </li>
 
-              <li class="mb-2">
-                <i class="devicon-html5-plain colored fs-5 mt-1"></i>
-                <span><strong>HTML5 / CSS3 / Bootstrap :</strong> création d'interfaces web responsives</span>
-              </li>
-            </ul>
-          </div>
+            <li class="mb-2">
+              <i class="bi bi-cpu fs-5 me-2"></i>
+              <span><strong>Assembleur RISC-V :</strong> registres, pile et appels de fonctions</span>
+            </li>
 
-          <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
-            <h5 class="fw-bold mb-3">Algorithmique & Données</h5>
+            <li class="mb-2">
+              <i class="devicon-html5-plain colored fs-5 me-2"></i>
+              <span><strong>HTML5 / CSS3 / Bootstrap :</strong> création d'interfaces web responsives</span>
+            </li>
+          </ul>
 
-            <ul class="list-unstyled">
-              <li class="mb-2">
-                <i class="bi bi-diagram-3 fs-5 mt-1"></i>
-                <span><strong>Structures linéaires et arbres :</strong> listes chaînées, arbres AVL et tas</span>
-              </li>
-
-              <li class="mb-2">
-                <i class="bi bi-hash fs-5 mt-1"></i>
-                <span><strong>Tables de hachage :</strong> gestion des collisions et recherche rapide</span>
-              </li>
-
-              <li class="mb-2">
-                <i class="bi bi-speedometer2 fs-5 mt-1"></i>
-                <span><strong>Complexité :</strong> analyse temporelle et spatiale des algorithmes</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
-            <h5 class="fw-bold mb-3">Environnements</h5>
-
-            <ul class="list-unstyled">
-              <li class="mb-2">
-                <i class="devicon-ubuntu-plain colored fs-5 mt-1"></i>
-                <span><strong>Linux (Ubuntu / WSL) :</strong> compilation GCC et ligne de commande</span>
-              </li>
-
-              <li class="mb-2">
-                <i class="bi bi-terminal fs-5 mt-1"></i>
-                <span><strong>Terminal Bash :</strong> gestion des droits, flux et processus</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
-            <h5 class="fw-bold mb-3">Outils</h5>
-
-            <ul class="list-unstyled">
-              <li class="mb-2">
-                <i class="devicon-vscode-plain colored fs-5 mt-1"></i>
-                <span><strong>Visual Studio Code :</strong> édition, extensions et débogage</span>
-              </li>
-              <li class="mb-2">
-                <i class="devicon-git-plain colored fs-5 mt-1"></i>
-                <span><strong>GitHub :</strong> suivi de versions et hébergement de dépôts</span>
-              </li>
-              <li class="mb-2">
-                <i class="bi bi-motherboard fs-5 mt-1"></i>
-                <span><strong>Simulateur RARS :</strong> exécution et débogage de code RISC-V</span>
-              </li>
-              <li class="mb-2">
-                <i class="bi bi-file-earmark-code fs-5 mt-1"></i>
-                <span><strong>Gedit :</strong> édition rapide de fichiers sous environnement Linux</span>
-              </li>
-            </ul>
-          </div>
-      
         </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
+
+          <h5 class="fw-bold mb-3">Algorithmique & Données</h5>
+
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-diagram-3 fs-5 me-2"></i>
+              <span><strong>Structures linéaires et arbres :</strong> listes chaînées, arbres AVL et tas</span>
+            </li>
+
+            <li class="mb-2">
+              <i class="bi bi-hash fs-5 me-2"></i>
+              <span><strong>Tables de hachage :</strong> gestion des collisions et recherche rapide</span>
+            </li>
+
+            <li class="mb-2">
+              <i class="bi bi-speedometer2 fs-5 me-2"></i>
+              <span><strong>Complexité :</strong> analyse temporelle et spatiale des algorithmes</span>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
+
+          <h5 class="fw-bold mb-3">Environnements</h5>
+
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="devicon-ubuntu-plain colored fs-5 me-2"></i>
+              <span><strong>Linux (Ubuntu / WSL) :</strong> compilation GCC et ligne de commande</span>
+            </li>
+
+            <li class="mb-2">
+              <i class="bi bi-terminal fs-5 me-2"></i>
+              <span><strong>Terminal Bash :</strong> gestion des droits, flux et processus</span>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-center">
+
+          <h5 class="fw-bold mb-3">Outils</h5>
+
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="devicon-vscode-plain colored fs-5 me-2"></i>
+              <span><strong>Visual Studio Code :</strong> édition, extensions et débogage</span>
+            </li>
+            <li class="mb-2">
+              <i class="devicon-git-plain colored fs-5 me-2"></i>
+              <span><strong>GitHub :</strong> suivi de versions et hébergement de dépôts</span>
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-motherboard fs-5 me-2"></i>
+               <span><strong>Simulateur RARS :</strong> exécution et débogage de code RISC-V</span>
+             </li>
+             <li class="mb-2">
+              <i class="bi bi-file-earmark-code fs-5 me-2"></i>
+              <span><strong>Gedit :</strong> édition rapide de fichiers sous environnement Linux</span>
+             </li>
+          </ul>
+
+        </div>
+      
       </div>
+
     </section>
 
     <!-- À PROPOS -->
-    <section id="apropos" class="min-vh-100 d-flex flex-column py-5">
-      <div class="container-fluid px-4"> 
+    <section id="apropos" class="min-vh-100 container-fluid d-flex flex-column py-5 px-4">
 
         <h2 class="police_section mb-4">-À Propos-</h2>
 
-        <div class="mt-5 mx-auto" style="max-width: 1024px;">
+        <div class="mt-5 mx-auto w-100" style="max-width: 1024px;">
+
           <div class="accordion shadow-sm rounded-4 overflow-hidden" id="accordionAPropos">
 
             <!-- 1. Présentation -->
             <div class="accordion-item border-0 border-bottom">
+
               <h2 class="accordion-header">
                 <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePresenter" aria-expanded="true" aria-controls="collapsePresenter">
                   Présentation
                 </button>
               </h2>
+
               <div id="collapsePresenter" class="accordion-collapse collapse show" data-bs-parent="#accordionAPropos">
+
                 <div class="accordion-body bg-body-secondary">
+
                   <p class="mb-0">
                     Tout a commencé lors d'un stage d'observation à l'Éducation nationale : on m'a confié la réalisation d'un site web. N'ayant pas encore de bases en programmation, j'ai adapté la tâche en développant une mise en page sous forme de diaporama. 
                     Cette première expérience a été le déclic : je voulais apprendre à maîtriser l'informatique. Aujourd'hui, je poursuis mes études en deuxième année de Licence, parcours DANT (Développement d'Applications - Nouvelles Technologies) à Sorbonne Université,
                     où je développe mes compétences en programmation, algorithmique, systèmes Linux et développement web. 
                     Je recherche un stage d'une durée de 3 mois afin d'acquérir de nouvelles expériences professionnelles et mettre en pratique mes compétences.
                   </p>
+
                 </div>
+
               </div>
+
             </div>
 
             <!-- 2. Formations -->
             <div class="accordion-item border-0 border-bottom">
+
               <h2 class="accordion-header">
                 <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFormation" aria-expanded="false" aria-controls="collapseFormation">
                   Formations
@@ -271,17 +302,23 @@
               </h2>
 
               <div id="collapseFormation" class="accordion-collapse collapse" data-bs-parent="#accordionAPropos">
+
                 <div class="accordion-body bg-body-secondary">
+
                   <p class="pb-2"><strong>Sorbonne Université</strong> | L2 Informatique, parcours DANT | 2026 - 2027</p>
                   <p class="pb-2"><strong>Sorbonne Université</strong> | L1 Mathématiques, Physique, Mécanique | 2025 - 2026</p>
                   <p class="mb-1"><strong>Lycée Henri Wallon, Aubervilliers</strong> | Baccalauréat général | 2025</p> 
                   <p class="opacity-75 mb-0">Mention Très bien - Spécialités Mathématiques et Physique-Chimie</p>
+
                 </div>
+
               </div>
+
             </div>
 
             <!-- 3. Expériences -->
             <div class="accordion-item border-0 border-bottom">
+
               <h2 class="accordion-header">
                 <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExperience" aria-expanded="false" aria-controls="collapseExperience">
                   Expériences
@@ -289,28 +326,37 @@
               </h2>
 
               <div id="collapseExperience" class="accordion-collapse collapse" data-bs-parent="#accordionAPropos">
+
                 <div class="accordion-body bg-body-secondary">
+
                   <h5><strong>Éducation nationale</strong> | Stage d'observation</h5>
 
-                  <ul class="mb-0">
+                  <ul class=" opacity-75 mb-0">
                     <li class="pb-2">Découverte de l’organisation interne et de la gestion administrative d’un établissement public.</li>
                     <li class="pb-2">Observation des outils numériques et des systèmes informatiques utilisés par le personnel.</li>
                     <li>Échanges avec différents métiers : direction, secrétariat et chefs de projets.</li>
                   </ul>
+
                 </div>
+
               </div>
+
             </div>
 
             <!-- 4. Passions -->
             <div class="accordion-item border-0">
+
               <h2 class="accordion-header">
                 <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePassions" aria-expanded="false" aria-controls="collapsePassions">
                   Passions
                 </button>
               </h2>
+
               <div id="collapsePassions" class="accordion-collapse collapse" data-bs-parent="#accordionAPropos">
+
                 <div class="accordion-body bg-body-secondary">
-                  <ul class="list-unstyled text-muted mb-0 d-flex flex-column gap-2">
+
+                  <ul class="list-unstyled mb-2">
                     <li class="py-1">
                       <i class="bi bi-controller text-dark me-2"></i><strong>Jeux vidéo de stratégie :</strong> réflexion tactique, gestion de ressources et prise de décision.
                     </li>
@@ -318,27 +364,31 @@
                       <i class="bi bi-people-fill text-dark me-2"></i><strong>Jeux de coopération :</strong> coordination, communication et résolution d'objectifs en équipe.
                     </li>
                   </ul>
+
                 </div>
+
               </div>
+
             </div>
 
           </div>
-        </div>
 
-      </div>
+        </div>
+        
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="min-vh-100 py-5 bg-body-secondary">
-      <div class="px-4">
-
+    <section id="contact" class="min-vh-100 container-fluid px-4 py-5 bg-body-secondary">
+  
         <h2 class="police_section">-Me Contacter-</h2>
 
         <div class="container mt-3 py-4">
           <div class="row g-5 align-items-center">
 
             <form class="col-12 col-lg-6">
+
               <div class="row">
+
                 <div class="col-12 col-lg-6 mb-3">
                   <label for="nom" class="form-label">Nom</label>
                   <input type="text" class="form-control" id="nom" placeholder="Saisissez votre nom" required>
@@ -348,6 +398,7 @@
                   <label for="prenom" class="form-label">Prénom</label>
                   <input type="text" class="form-control" id="prenom" placeholder="Saisissez votre prénom" required>
                 </div>
+
               </div>
 
               <div class="mb-3">
@@ -374,6 +425,7 @@
               <h5>Retrouvez-moi aussi sur :</h5>
 
               <div class="d-flex justify-content-center gap-4 mt-3">
+
                 <a href="https://www.linkedin.com/in/cedric-chen-05a59b444" target="_blank" rel="noopener noreferrer" class="text-dark fs-2" aria-label="LinkedIn">
                   <i class="bi bi-linkedin"></i>
                 </a>
@@ -385,13 +437,13 @@
                 <a href="mailto:cedchen2007@gmail.com" class="text-dark fs-2" aria-label="E-mail">
                   <i class="bi bi-envelope-fill"></i>
                 </a>
+
               </div>
             </div>
 
           </div>
         </div>
 
-      </div>
     </section>
 
   </main>
@@ -403,27 +455,35 @@
 
         <!-- Colonne 1 : Identité -->
         <div class="col-12 col-md-4">
+
           <h5 class="fw-bold">Cedric CHEN</h5>
+
           <p class="opacity-75 small">
             Étudiant en L2 Informatique à Sorbonne Université.
           </p>
+
         </div>
 
         <!-- Colonne 2 : Liens rapides -->
         <div class="col-6 col-md-4">
+
           <h6 class="fw-bold">Navigation</h6>
+          
           <ul class="list-unstyled small">
-            <li><a href="#" class="text-white text-decoration-none">Accueil</a></li>
+            <li><a href="#accueil" class="text-white text-decoration-none">Accueil</a></li>
             <li><a href="#projets" class="text-white text-decoration-none">Projets</a></li>
             <li><a href="#competences" class="text-white text-decoration-none">Compétences</a></li>
             <li><a href="#apropos" class="text-white text-decoration-none">À Propos</a></li>
             <li><a href="#contact" class="text-white text-decoration-none">Me Contacter</a></li>
           </ul>
+
         </div>
 
         <!-- Colonne 3 : Informations légales -->
         <div class="col-6 col-md-4">
+
           <h6 class="fw-bold">Informations légales</h6>
+
           <ul class="list-unstyled small">
             <li>
               <a href="#" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#modalMentionsLegales">
@@ -433,6 +493,7 @@
             <li class="opacity-75">Site réalisé dans le cadre d'un projet universitaire.</li>
             <li class="opacity-75">Aucune donnée personnelle n'est conservée.</li>
           </ul>
+
         </div>
 
       </div>
@@ -442,7 +503,9 @@
       <p class="text-center opacity-75 small mb-0">
         © 2026 Cedric CHEN — Tous droits réservés
       </p>
+
     </div>
+
   </footer>
 
   <!-- MODAL MENTIONS LÉGALES -->
@@ -452,14 +515,15 @@
         
         <div class="modal-header bg-dark text-white">
           <h5 class="modal-title fw-bold">Mentions légales</h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
         </div>
 
         <div class="modal-body small">
+
           <p><strong>Éditeur :</strong> Cedric CHEN, étudiant à Sorbonne Université.</p>
           <p><strong>Contact :</strong> cedchen2007@gmail.com</p>
           <p><strong>Hébergement :</strong> GitHub Pages.</p>
-          <p class="mb-0"><strong>Propriété intellectuelle :</strong> Contenus et codes réalisés par Cedric CHEN (hors logos et icônes libres de droits).</p>
+          <p>Contenus et codes réalisés par Cedric CHEN (hors logos et icônes libres de droits).</p>
+          
         </div>
 
         <div class="modal-footer">
@@ -471,5 +535,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
