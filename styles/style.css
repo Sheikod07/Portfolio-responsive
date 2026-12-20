@@ -1,44 +1,55 @@
-/* 1. Défilement fluide au clic sur les liens du menu */
 html {
   scroll-behavior: smooth;
 }
 
-/* 2. Images toujours responsives */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
 img {
   max-width: 100%;
 }
 
-/* 3. Effets au survol sur les liens du footer et icônes de contact */
 footer a,
-#contact a {
-  transition: opacity 0.25s ease, transform 0.25s ease;
+#contact a,
+header a {
+  transition: opacity 0.25s, transform 0.25s;
   display: inline-block;
 }
 
 footer a:hover,
-#contact a:hover {
+#contact a:hover,
+header a:hover {
   opacity: 0.7;
   transform: translateY(-2px);
 }
 
-/* 4. Animation légère au survol de la carte projet */
 #projets .card {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 #projets .card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+  transform: translateY(-8px);
+}
+
+#projets .card-img-top {
+  height: 180px;
+  width: 100%;
 }
 
 section {
-  scroll-margin-top : 80px;
+  scroll-margin-top: 75px;
 }
 
-p{
-  font-family: Arial, Helvetica, sans-serif, serif;
+#apropos .accordion-button:focus {
+  box-shadow: none;
+  border-color: transparent;
 }
 
-.police_section {
-    font-family : URW Chancery L, cursive;
+#apropos .accordion-item.border-bottom {
+  border-bottom-color: rgba(0, 0, 0, 0.25) !important;
+}
+
+[data-bs-theme="dark"] #apropos .accordion-item.border-bottom {
+  border-bottom-color: rgba(255, 255, 255, 0.25) !important;
 }
