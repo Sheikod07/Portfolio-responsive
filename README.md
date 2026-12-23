@@ -2,7 +2,7 @@
 
 Portfolio personnel développé dans le cadre de ma Licence 2 d'Informatique (parcours DANT) à **Sorbonne Université**. Il présente mon parcours, mes compétences techniques, mes projets universitaires ainsi qu'un formulaire de contact fonctionnel.
 
-🔗 **Démo en ligne :** [Voir mon portfolio sur GitHub Pages](https://sheikod07.github.io/<nom-du-repo>/)
+🔗 **Démo en ligne :** [Voir mon portfolio sur GitHub Pages](https://sheikod07.github.io/Portfolio-responsive/)
 
 ## Aperçu des sections
 * **Accueil :** présentation rapide, parcours et téléchargement direct du CV.
